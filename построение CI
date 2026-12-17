@@ -1,0 +1,6 @@
+cloud-ci241-akshurayeva/
+  calculator.py
+  test_calculator.py
+  requirments.txt
+  websote/index.html
+  .github/workflows/ci-cd.yml
